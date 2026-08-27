@@ -1,5 +1,7 @@
 # Agent Swarm — Claude Code Skill
 
+> Открытый проект [EQ Platform](https://eq.team) — [страница проекта](https://eq.team/open-source/oss-agent-swarm-skill/)
+
 Parallel coding agents via `tmux` + `git worktree` + `claude -p`.
 
 Launch multiple isolated Claude agents that work on separate features simultaneously, each in its own git worktree and tmux session. You orchestrate — they code.
